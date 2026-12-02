@@ -293,7 +293,7 @@ pp.onclick=openPlan;pp.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventD
 const BA=[
 ["antes_sala","livingroom_01","A sala da frente","Três compartimentos separados deram lugar a uma sala contínua com três janelas para a avenida."],
 ["antes_jantar","diningroom_01","A sala de jantar","Paredes forradas e teto rebaixado substituídos por paredes claras, soalho recuperado e pé-direito total."],
-["antes_suite","bedroom_06","A suite","O quarto do tardoz e a marquise passaram a ser uma suite de 25 m² com casa de banho em lioz."]
+["antes_cozinha","kitchen_02","A cozinha","A antiga cozinha, pequena e degradada, deu lugar a uma cozinha nova por medida, com ilha em ónix verde e aberta para a sala."]
 ];
 document.getElementById("ba").innerHTML=BA.map(b=>`<div><div class="pair"><figure><img src="img/${b[0]}.jpg" alt="${esc(b[2])}, antes da obra"><figcaption>Antes</figcaption></figure><figure><img src="img/${b[1]}.jpg" alt="${esc(b[2])}, depois da obra"><figcaption>Depois</figcaption></figure></div><h3>${esc(b[2])}</h3><p>${esc(b[3])}</p></div>`).join("");
 }
