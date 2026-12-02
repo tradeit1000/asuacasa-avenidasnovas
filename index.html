@@ -37,6 +37,7 @@ nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);fl
 .links{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
 .links a{text-decoration:none;color:var(--mute)}
 .links a:hover{color:var(--ink)}
+.lang{font-weight:600;font-size:14px;text-decoration:none;border:1.5px solid var(--line);border-radius:999px;padding:8px 12px;min-height:40px;display:inline-flex;align-items:center}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;font-size:15px;border:0;cursor:pointer;white-space:nowrap}
 .btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
 .btn:focus-visible,.chip:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--honey);outline-offset:3px}
@@ -102,7 +103,7 @@ details p{margin:10px 0 0;color:var(--mute)}
 .contact{background:var(--onyxbg)}
 .contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:32px;align-items:center}
 .contact .act{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
-.contact code{font:15px Inter,sans-serif;color:var(--onyx);font-weight:600}
+.contact .row{display:flex;gap:10px;flex-wrap:wrap}.btn.wa{background:#1f7a4d;color:#fff;min-width:200px}.cinfo{font-size:16px;margin:6px 0 0;line-height:1.7}.cinfo a{color:var(--onyx);font-weight:600}
 footer{padding:28px max(5vw,16px);font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 dialog{border:0;padding:0;background:#0d0b09;color:#fff;max-width:100vw;max-height:100vh;width:100vw;height:100vh;margin:0}
@@ -114,14 +115,15 @@ dialog::backdrop{background:#0d0b09}
 .lb .nav{display:flex;justify-content:center;gap:12px;padding:12px}
 .lb button{min-width:44px;min-height:44px;border-radius:999px;border:1px solid #fff5;background:transparent;color:#fff;font:500 15px Inter,sans-serif;padding:0 16px;cursor:pointer}
 @media(max-width:900px){.ba{grid-template-columns:1fr}.plan,.intro,.hood,.contact .wrap{grid-template-columns:1fr}}
-@media(max-width:600px){.links{display:none}nav .wrap{flex-wrap:nowrap;gap:10px}.brand{font-size:17px}nav .btn{padding:0 14px;font-size:14px}.pois{grid-template-columns:1fr}.hero{min-height:78svh}.facts div{padding:16px}.facts b{font-size:26px}}
+@media(max-width:600px){.bsub{display:none}.links{display:none}nav .wrap{flex-wrap:nowrap;gap:10px}.brand{font-size:17px}nav .btn{padding:0 14px;font-size:14px}.pois{grid-template-columns:1fr}.hero{min-height:78svh}.facts div{padding:16px}.facts b{font-size:26px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.grid img{transition:none}}
 </style>
 </head>
 <body>
 <nav><div class="wrap">
-<a class="brand" href="#topo"><i>A sua</i> Casa · Avenidas Novas</a>
+<a class="brand" href="#topo"><i>A sua</i> Casa<span class="bsub"> · Avenidas Novas</span></a>
 <div class="links"><a href="#casa">A casa</a><a href="#fotos">Fotografias</a><a href="#renovacao">Renovação</a><a href="#planta">Planta</a><a href="#bairro">Bairro</a><a href="#visitas">Visitas</a></div>
+<a class="lang" href="en.html" lang="en">EN</a>
 <a class="btn" href="#contacto">Marcar visita</a>
 </div></nav>
 
@@ -241,9 +243,9 @@ dialog::backdrop{background:#0d0b09}
 <p style="margin-top:14px">Somos nós que mostramos a casa. Envie mensagem a dizer quando lhe dá jeito e combinamos a visita.</p>
 </div>
 <div class="act">
-<a class="btn" href="https://www.instagram.com/asuacasa.avenidasnovas/">Mensagem no Instagram</a>
-<a class="btn ghost" href="https://www.idealista.pt/imovel/35518312/">Ver anúncio no idealista</a>
-<span class="mute" style="font-size:14px">Instagram <code>@asuacasa.avenidasnovas</code> · idealista, referência <code>35518312</code></span>
+<a class="btn wa" href="https://wa.me/351916151739?text=Ol%C3%A1%2C%20vi%20o%20site%20da%20casa%20das%20Avenidas%20Novas%20e%20gostava%20de%20marcar%20uma%20visita.">WhatsApp</a>
+<div class="row"><a class="btn ghost" href="tel:+351916151739">Ligar</a><a class="btn ghost" href="mailto:joaocbslaires@gmail.com?subject=Casa%20Avenidas%20Novas">Email</a></div>
+<p class="cinfo">+351 916 151 739<br>joaocbslaires@gmail.com<br><span class="mute">Instagram <a href="https://www.instagram.com/asuacasa.avenidasnovas/">@asuacasa.avenidasnovas</a> · <a href="https://www.idealista.pt/imovel/35518312/">anúncio no idealista</a></span></p>
 </div>
 </div></section>
 
