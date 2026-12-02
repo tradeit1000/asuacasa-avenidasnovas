@@ -63,7 +63,7 @@ nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);fl
 .grid img{width:100%;aspect-ratio:3/2;object-fit:cover;transition:transform .5s}
 .grid button:hover img{transform:scale(1.03)}
 .grid figcaption{position:absolute;left:8px;bottom:8px;background:rgba(20,15,10,.62);color:#fff;font-size:13px;padding:3px 10px;border-radius:999px}
-.ba{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.ba{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:28px;max-width:980px}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:6px}
 .pair figure{margin:0;position:relative}
 .pair img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px}
@@ -292,8 +292,7 @@ const openPlan=()=>open([["img/planta.png","Planta"]],0);
 pp.onclick=openPlan;pp.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openPlan()}};
 const BA=[
 ["antes_sala","livingroom_01","A sala da frente","Três compartimentos separados deram lugar a uma sala contínua com três janelas para a avenida."],
-["antes_jantar","diningroom_01","A sala de jantar","Paredes forradas e teto rebaixado substituídos por paredes claras, soalho recuperado e pé-direito total."],
-["antes_cozinha","kitchen_02","A cozinha","A antiga cozinha, pequena e degradada, deu lugar a uma cozinha nova por medida, com ilha em ónix verde e aberta para a sala."]
+["antes_jantar","diningroom_01","A sala de jantar","Paredes forradas e teto rebaixado substituídos por paredes claras, soalho recuperado e pé-direito total."]
 ];
 document.getElementById("ba").innerHTML=BA.map(b=>`<div><div class="pair"><figure><img src="img/${b[0]}.jpg" alt="${esc(b[2])}, antes da obra"><figcaption>Antes</figcaption></figure><figure><img src="img/${b[1]}.jpg" alt="${esc(b[2])}, depois da obra"><figcaption>Depois</figcaption></figure></div><h3>${esc(b[2])}</h3><p>${esc(b[3])}</p></div>`).join("");
 }
