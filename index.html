@@ -118,6 +118,33 @@ dialog::backdrop{background:#0d0b09}
 .vid .tag{display:inline-block;font:600 13px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--honey);margin-bottom:10px}
 .btn.ghost{background:transparent;color:inherit;border:1px solid currentColor}
 @media(max-width:900px){.vid{grid-template-columns:1fr;gap:20px}.vid video{height:auto;width:100%;max-height:none}}
+#bairro .tag{display:inline-block;font:600 13px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--honey);margin-bottom:10px}
+.hoodtop{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(20px,4vw,56px);align-items:end;margin-bottom:28px}
+.chips2{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips2 li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14.5px}.chips2 b{color:var(--honey);margin-right:6px}
+.poigrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.poi{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.poi.feat{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}
+.ph{position:relative}
+.ph .track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;aspect-ratio:4/3}
+.ph .track::-webkit-scrollbar{display:none}
+.ph figure{margin:0;flex:0 0 100%;scroll-snap-align:start;position:relative}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ph figcaption{position:absolute;right:6px;top:6px;font-size:10.5px;background:#0007;color:#fff;padding:2px 6px;border-radius:4px}
+.ph figcaption a{color:#fff;text-decoration:none}
+.ph .dots{position:absolute;left:0;right:0;bottom:10px;display:flex;justify-content:center;gap:6px;pointer-events:none}
+.ph .dots button{pointer-events:auto;width:9px;height:9px;padding:0;border-radius:50%;border:0;background:#fff8;cursor:pointer}
+.ph .dots button[aria-current=true]{background:#fff}
+.ph .nx{position:absolute;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:50%;border:0;background:#fffd;color:#2a251f;font-size:20px;cursor:pointer;display:grid;place-items:center}
+.ph .nx.p{left:10px}.ph .nx.n{right:10px}
+.pt{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.pt .walk{font:600 13px Inter,sans-serif;color:var(--onyx)}
+.pt h3{margin:0;font-family:Newsreader,Georgia,serif;font-weight:500;font-size:clamp(24px,2.4vw,30px)}
+.pt p{margin:0;color:var(--mute)}
+.pt .maps{margin-top:auto;padding-top:10px;font-weight:600;color:var(--honey);text-decoration:none}
+.pt .maps:hover{text-decoration:underline}
+.poi.feat .pt{justify-content:center;padding:28px 32px}
+@media(max-width:900px){.hoodtop,.poi.feat{grid-template-columns:1fr}.poigrid{grid-template-columns:1fr}}
 @media(max-width:900px){.ba{grid-template-columns:1fr}.plan,.intro,.hood,.contact .wrap{grid-template-columns:1fr}}
 @media(max-width:600px){.bsub{display:none}nav .wrap{flex-wrap:wrap;gap:8px 10px;padding-bottom:8px}.links{order:3;width:100%;flex-wrap:nowrap;overflow-x:auto;gap:8px;scrollbar-width:none;padding-bottom:2px}.links::-webkit-scrollbar{display:none}.links a{flex:none;font-size:14px;padding:7px 12px;border-radius:999px;background:var(--soft);color:var(--ink)}.brand{font-size:17px}nav .btn{padding:0 14px;font-size:14px}.pois{grid-template-columns:1fr}.hero{min-height:78svh}.facts div{padding:16px}.facts b{font-size:26px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.grid img{transition:none}}
@@ -126,7 +153,7 @@ dialog::backdrop{background:#0d0b09}
 <body>
 <nav><div class="wrap">
 <a class="brand" href="#topo"><i>A sua</i> Casa<span class="bsub"> · Avenidas Novas</span></a>
-<div class="links"><a href="#video">Vídeo</a><a href="#casa">A casa</a><a href="#fotos">Fotografias</a><a href="#renovacao">Renovação</a><a href="#planta">Planta</a><a href="#bairro">Bairro</a><a href="#visitas">Informações</a></div>
+<div class="links"><a href="#video">Vídeo</a><a href="#casa">A casa</a><a href="#bairro">Localização</a><a href="#fotos">Fotografias</a><a href="#renovacao">Renovação</a><a href="#planta">Planta</a><a href="#visitas">Informações</a></div>
 <a class="lang" href="en.html" lang="en">EN</a>
 <a class="btn" href="#contacto">Marcar visita</a>
 </div></nav>
@@ -149,7 +176,7 @@ dialog::backdrop{background:#0d0b09}
 <div><b>Varanda</b><span>pequena varanda e lavandaria com arrumos</span></div>
 </section>
 
-<section class="band" id="video"><div class="wrap vid">
+<section class="band soft" id="video"><div class="wrap vid">
 <video src="img/video.mp4" poster="img/video_poster.jpg" controls muted playsinline preload="metadata" aria-label="Visita em vídeo ao apartamento"></video>
 <div>
 <span class="tag">Visita em vídeo · 3 min</span>
@@ -170,13 +197,39 @@ dialog::backdrop{background:#0d0b09}
 <img src="img/kitchen_02.jpg" alt="Cozinha com ilha em ónix verde e bancada em mármore">
 </div></section>
 
-<section class="band soft" id="fotos"><div class="wrap">
+<section class="band soft" id="bairro"><div class="wrap">
+<div class="hoodtop"><div><span class="tag">Localização</span><h2>Plano, calmo e com o melhor de Lisboa a pé</h2><p class="lede" style="margin-top:14px">Uma das zonas mais planas e tranquilas do centro de Lisboa, ótima para fazer tudo a pé, com carrinho de bebé ou de bicicleta. Farmácias, bancos, supermercados, escolas, cafés e restaurantes ficam à porta. E a poucos minutos estão alguns dos sítios mais bonitos da cidade.</p></div><ul class="chips2"><li><b>5 min</b>Metro Campo Pequeno</li><li><b>10 min</b>Avenida de Roma</li><li><b>15 min de carro</b>Aeroporto, pelo Eixo Norte-Sul e 2.ª Circular</li></ul></div>
+<div class="poigrid">
+<article class="poi feat">
+<div class="ph"><div class="track"><figure><img src="img/poi/cam1.jpg" alt="Pala curva do novo Centro de Arte Moderna, de Kengo Kuma" loading="lazy"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Centro_de_Arte_Moderna,_Funda%C3%A7%C3%A3o_Calouste_Gulbenkian,_Lisboa_03.jpg" target="_blank" rel="noopener">Foto: GualdimG · CC BY-SA 4.0</a></figcaption></figure><figure><img src="img/poi/gulb.jpg" alt="Lago do jardim da Gulbenkian" loading="lazy"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Gulbenkian_April_2009-2.jpg" target="_blank" rel="noopener">Foto: Alvesgaspar · CC BY-SA 3.0</a></figcaption></figure></div></div>
+<div class="pt"><span class="walk">10 min a pé</span><h3>Gulbenkian e o novo CAM</h3><p>O jardim da Gulbenkian é um dos mais bonitos de Lisboa. Ao lado, o Centro de Arte Moderna reabriu em 2024 com projeto do arquiteto japonês Kengo Kuma, com a sua grande pala de madeira sobre o jardim.</p><a class="maps" href="https://www.google.com/maps/search/?api=1&query=Centro+de+Arte+Moderna+Gulbenkian%2C+Lisboa" target="_blank" rel="noopener">Ver no Google Maps →</a></div>
+</article>
+<article class="poi">
+<div class="ph"><div class="track"><figure><img src="img/poi/eci1.jpg" alt="Edifício do El Corte Inglés de Lisboa visto do parque" loading="lazy"><figcaption><a href="https://commons.wikimedia.org/wiki/File:2016-10-19_Lissabon_6057_(30823766242).jpg" target="_blank" rel="noopener">Foto: swissbert · CC0</a></figcaption></figure><figure><img src="img/poi/eci2.jpg" alt="El Corte Inglés de Lisboa entre árvores e relva" loading="lazy"><figcaption><a href="https://commons.wikimedia.org/wiki/File:2016-10-19_Lissabon_6062_(30823757342).jpg" target="_blank" rel="noopener">Foto: swissbert · CC0</a></figcaption></figure></div></div>
+<div class="pt"><span class="walk">15 min a pé</span><h3>El Corte Inglés</h3><p>Provavelmente o melhor espaço comercial de Lisboa: moda, casa, um supermercado gourmet excelente, restaurantes e cinemas, tudo debaixo do mesmo teto.</p><a class="maps" href="https://www.google.com/maps/search/?api=1&query=El+Corte+Ingl%C3%A9s%2C+Lisboa" target="_blank" rel="noopener">Ver no Google Maps →</a></div>
+</article>
+<article class="poi">
+<div class="ph"><div class="track"><figure><img src="img/poi/sald1.jpg" alt="Monumento ao Duque de Saldanha" loading="lazy"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Monumento_ao_Duque_de_Saldanha_-_Lisboa_-_Portugal_(52737352882).jpg" target="_blank" rel="noopener">Foto: Vitor Oliveira · CC BY-SA 2.0</a></figcaption></figure><figure><img src="img/poi/sald2.jpg" alt="Quiosque e edifício clássico na Praça Duque de Saldanha" loading="lazy"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Pra%C3%A7a_Duque_de_Saldanha_-_Lisboa_-_Portugal_(53447288921).jpg" target="_blank" rel="noopener">Foto: Vitor Oliveira · CC BY-SA 2.0</a></figcaption></figure></div></div>
+<div class="pt"><span class="walk">10 min a pé</span><h3>Saldanha</h3><p>O centro das Avenidas Novas: metro das linhas amarela e vermelha, escritórios, esplanadas, restaurantes e o Atrium Saldanha.</p><a class="maps" href="https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+Duque+de+Saldanha%2C+Lisboa" target="_blank" rel="noopener">Ver no Google Maps →</a></div>
+</article>
+<article class="poi">
+<div class="ph"><div class="track"><figure><img src="img/poi/park1.jpg" alt="Vista do Parque Eduardo VII sobre a cidade e o rio" loading="lazy"><figcaption><a href="https://commons.wikimedia.org/wiki/File:2025-08-22_Lisbon,_Parque_Eduardo_VII.jpg" target="_blank" rel="noopener">Foto: Alexkom000 · CC BY 4.0</a></figcaption></figure><figure><img src="img/poi/estufa1.jpg" alt="Interior da Estufa Fria, com plantas e esculturas" loading="lazy"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Estufa-Fria-Lisboa-2017.jpg" target="_blank" rel="noopener">Foto: 0000ff · CC BY-SA 4.0</a></figcaption></figure></div></div>
+<div class="pt"><span class="walk">20 min a pé</span><h3>Parque Eduardo VII e Estufa Fria</h3><p>O grande parque da cidade, com vista até ao Tejo. Lá dentro, a Estufa Fria é um jardim tropical escondido, com lagos, fetos gigantes e trilhos de sombra.</p><a class="maps" href="https://www.google.com/maps/search/?api=1&query=Estufa+Fria%2C+Parque+Eduardo+VII%2C+Lisboa" target="_blank" rel="noopener">Ver no Google Maps →</a></div>
+</article>
+<article class="poi">
+<div class="ph"><div class="track"><figure><img src="img/poi/park2.jpg" alt="Jardins do Parque Eduardo VII, onde fica o Clube VII" loading="lazy"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Lisboa,_Parque_Eduardo_VII.jpg" target="_blank" rel="noopener">Foto: Koshelyev · CC BY-SA 3.0</a></figcaption></figure><figure><img src="img/poi/estufa2.jpg" alt="Lago com nenúfares na Estufa Fria" loading="lazy"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Estufa_Fria_-_Lisboa_-_Portugal_(21298019390).jpg" target="_blank" rel="noopener">Foto: Vitor Oliveira · CC BY-SA 2.0</a></figcaption></figure></div></div>
+<div class="pt"><span class="walk">20 min a pé</span><h3>Clube VII</h3><p>Um dos ginásios mais conhecidos de Lisboa, dentro do Parque Eduardo VII: health club, piscina e ténis, rodeados de verde.</p><a class="maps" href="https://www.google.com/maps/search/?api=1&query=Clube+VII%2C+Parque+Eduardo+VII%2C+Lisboa" target="_blank" rel="noopener">Ver no Google Maps →</a></div>
+</article>
+</div>
+</div></section>
+
+<section class="band" id="fotos"><div class="wrap">
 <h2>Fotografias</h2>
 <div class="tabs" role="group" aria-label="Filtrar fotografias" id="tabs"></div>
 <div class="grid" id="grid"></div>
 </div></section>
 
-<section class="band" id="renovacao"><div class="wrap">
+<section class="band soft" id="renovacao"><div class="wrap">
 <h2>Antes e depois da renovação</h2>
 <p class="lede" style="margin-top:14px">A obra transformou uma casa compartimentada, com tetos rebaixados e acabamentos gastos, numa casa aberta e luminosa.</p>
 <div class="ba" id="ba"></div>
@@ -191,7 +244,7 @@ dialog::backdrop{background:#0d0b09}
 <p class="credit">Projeto de arquitetura e acompanhamento da obra: Atelier TUA. O projeto, os mapas de trabalhos e as faturas da obra podem ser consultados por compradores interessados.</p>
 </div></section>
 
-<section class="band soft" id="planta"><div class="wrap">
+<section class="band" id="planta"><div class="wrap">
 <h2>Planta</h2>
 <div class="plan">
 <div class="pic" id="planpic" role="button" tabindex="0" aria-label="Ampliar planta"><img src="img/planta.png" alt="Planta do apartamento com sala, cozinha, três quartos, quatro casas de banho e lavandaria"></div>
@@ -214,21 +267,7 @@ dialog::backdrop{background:#0d0b09}
 </div>
 </div></section>
 
-<section class="band" id="bairro"><div class="wrap hood">
-<img src="img/building_02.jpg" alt="Avenida Elias Garcia arborizada, com esplanada no rés-do-chão">
-<div>
-<h2>Plano, calmo e com tudo a pé</h2>
-<p style="margin-top:14px">Uma das zonas mais planas e tranquilas do centro de Lisboa, ótima para fazer tudo a pé, com carrinho de bebé ou de bicicleta. Farmácias, bancos, supermercados, escolas, cafés e restaurantes ficam à porta.</p>
-<ul class="pois">
-<li><b>Campo Pequeno</b><span>Metro, espetáculos, centro comercial</span></li>
-<li><b>Saldanha</b><span>Metro, linhas amarela e vermelha</span></li>
-<li><b>El Corte Inglés</b><span>Compras e supermercado</span></li>
-<li><b>Avenida de Roma</b><span>Comércio de rua</span></li>
-<li><b>Gulbenkian e CAM</b><span>Jardim, museu e o novo Centro de Arte Moderna (Kengo Kuma)</span></li>
-<li><b>Acessos</b><span>Eixo Norte-Sul, 2.ª Circular, aeroporto</span></li>
-</ul>
-</div>
-</div></section>
+
 
 <section class="band soft" id="visitas"><div class="wrap">
 <h2>Informações adicionais</h2>
@@ -307,6 +346,11 @@ const BA=[
 ];
 document.getElementById("ba").innerHTML=BA.map(b=>`<div><div class="pair"><figure><img src="img/${b[0]}.jpg" alt="${esc(b[2])}, antes da obra"><figcaption>Antes</figcaption></figure><figure><img src="img/${b[1]}.jpg" alt="${esc(b[2])}, depois da obra"><figcaption>Depois</figcaption></figure></div><h3>${esc(b[2])}</h3><p>${esc(b[3])}</p></div>`).join("");
 }
+</script>
+<script>
+document.querySelectorAll('.ph').forEach(ph=>{const t=ph.querySelector('.track'),f=[...t.children];if(f.length<2)return;const d=document.createElement('div');d.className='dots';f.forEach((_,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label',(i+1)+'/'+f.length);b.onclick=()=>t.scrollTo({left:i*t.clientWidth,behavior:'smooth'});d.appendChild(b)});ph.appendChild(d);
+const mk=(c,s,dir)=>{const b=document.createElement('button');b.type='button';b.className='nx '+c;b.textContent=s;b.setAttribute('aria-label',dir);b.onclick=()=>{const i=Math.round(t.scrollLeft/t.clientWidth);t.scrollTo({left:((i+(c=='n'?1:-1)+f.length)%f.length)*t.clientWidth,behavior:'smooth'})};ph.appendChild(b)};mk('p','‹','prev');mk('n','›','next');
+const up=()=>{const i=Math.round(t.scrollLeft/t.clientWidth);[...d.children].forEach((b,j)=>b.setAttribute('aria-current',j==i))};t.addEventListener('scroll',up,{passive:true});up()});
 </script>
 </body>
 </html>
