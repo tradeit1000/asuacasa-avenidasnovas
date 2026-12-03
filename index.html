@@ -113,6 +113,11 @@ dialog::backdrop{background:#0d0b09}
 .lb .stage img{max-height:100%;max-width:100%;object-fit:contain}
 .lb .nav{display:flex;justify-content:center;gap:12px;padding:12px}
 .lb button{min-width:44px;min-height:44px;border-radius:999px;border:1px solid #fff5;background:transparent;color:#fff;font:500 15px Inter,sans-serif;padding:0 16px;cursor:pointer}
+.vid{display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:40px;align-items:center}
+.vid video{display:block;height:min(78vh,760px);aspect-ratio:9/16;max-width:100%;border-radius:14px;background:#000;box-shadow:0 18px 40px #2a251f22}
+.vid .tag{display:inline-block;font:600 13px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--honey);margin-bottom:10px}
+.btn.ghost{background:transparent;color:inherit;border:1px solid currentColor}
+@media(max-width:900px){.vid{grid-template-columns:1fr;gap:20px}.vid video{height:auto;width:100%;max-height:none}}
 @media(max-width:900px){.ba{grid-template-columns:1fr}.plan,.intro,.hood,.contact .wrap{grid-template-columns:1fr}}
 @media(max-width:600px){.bsub{display:none}nav .wrap{flex-wrap:wrap;gap:8px 10px;padding-bottom:8px}.links{order:3;width:100%;flex-wrap:nowrap;overflow-x:auto;gap:8px;scrollbar-width:none;padding-bottom:2px}.links::-webkit-scrollbar{display:none}.links a{flex:none;font-size:14px;padding:7px 12px;border-radius:999px;background:var(--soft);color:var(--ink)}.brand{font-size:17px}nav .btn{padding:0 14px;font-size:14px}.pois{grid-template-columns:1fr}.hero{min-height:78svh}.facts div{padding:16px}.facts b{font-size:26px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.grid img{transition:none}}
@@ -121,7 +126,7 @@ dialog::backdrop{background:#0d0b09}
 <body>
 <nav><div class="wrap">
 <a class="brand" href="#topo"><i>A sua</i> Casa<span class="bsub"> · Avenidas Novas</span></a>
-<div class="links"><a href="#casa">A casa</a><a href="#fotos">Fotografias</a><a href="#renovacao">Renovação</a><a href="#planta">Planta</a><a href="#bairro">Bairro</a><a href="#visitas">Informações</a></div>
+<div class="links"><a href="#video">Vídeo</a><a href="#casa">A casa</a><a href="#fotos">Fotografias</a><a href="#renovacao">Renovação</a><a href="#planta">Planta</a><a href="#bairro">Bairro</a><a href="#visitas">Informações</a></div>
 <a class="lang" href="en.html" lang="en">EN</a>
 <a class="btn" href="#contacto">Marcar visita</a>
 </div></nav>
@@ -131,7 +136,7 @@ dialog::backdrop{background:#0d0b09}
 <div class="txt">
 <h1>T3 renovado nas Avenidas Novas</h1>
 <p class="sub">153 m² de luz, tetos altos e acabamentos em pedra e madeira, numa avenida calma a dois passos do Campo Pequeno.</p>
-<div class="price"><b>897.500 €</b><a class="btn" href="#contacto">Marcar visita</a><span>Venda direta pelo proprietário, sem comissões</span></div>
+<div class="price"><b>897.500 €</b><a class="btn" href="#contacto">Marcar visita</a><a class="btn ghost" href="#video">▶ Ver vídeo</a><span>Venda direta pelo proprietário, sem comissões</span></div>
 </div>
 </header>
 
@@ -143,6 +148,17 @@ dialog::backdrop{background:#0d0b09}
 <div><b>2023</b><span>renovação total</span></div>
 <div><b>Varanda</b><span>pequena varanda e lavandaria com arrumos</span></div>
 </section>
+
+<section class="band" id="video"><div class="wrap vid">
+<video src="img/video.mp4" poster="img/video_poster.jpg" controls muted playsinline preload="metadata" aria-label="Visita em vídeo ao apartamento"></video>
+<div>
+<span class="tag">Visita em vídeo · 3 min</span>
+<h2>Entre e veja a casa toda</h2>
+<p class="lede" style="margin-top:14px">Da entrada à sala de 34 m², da cozinha em ónix às duas suites: percorra a casa como se lá estivesse.</p>
+<p>Gostou? Marque uma visita: mostramos a casa em 48 horas, também ao fim de semana. Se estiver fora de Lisboa, fazemos uma visita em direto por videochamada.</p>
+<p style="margin-top:20px"><a class="btn" href="#contacto">Marcar visita</a></p>
+</div>
+</div></section>
 
 <section class="band" id="casa"><div class="wrap intro">
 <div>
@@ -208,7 +224,7 @@ dialog::backdrop{background:#0d0b09}
 <li><b>Saldanha</b><span>Metro, linhas amarela e vermelha</span></li>
 <li><b>El Corte Inglés</b><span>Compras e supermercado</span></li>
 <li><b>Avenida de Roma</b><span>Comércio de rua</span></li>
-<li><b>Gulbenkian</b><span>Museu e jardim</span></li>
+<li><b>Gulbenkian e CAM</b><span>Jardim, museu e o novo Centro de Arte Moderna (Kengo Kuma)</span></li>
 <li><b>Acessos</b><span>Eixo Norte-Sul, 2.ª Circular, aeroporto</span></li>
 </ul>
 </div>
