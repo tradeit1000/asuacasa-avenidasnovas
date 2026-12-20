@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casa com jardim · Amoreiras</title>
+<meta name="claude:search" content="Site de venda de um apartamento de rés-do-chão com jardim privativo em Lisboa, perto das Amoreiras e do Parque Eduardo VII. Mostra o preço, os números principais da casa, uma galeria de fotografias, a planta, os pontos de interesse do bairro e os contactos para marcar visita. Parecido com uma brochura imobiliária de um único imóvel.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Same family as the Elias Garcia site: Newsreader + Inter, warm white, one accent.
+   Here the accent is the garden: leaf green leads, terracotta for what matters. */
+:root{color-scheme:light dark;--bg:light-dark(#fbf8f2,#16140f);--ink:light-dark(#2a251f,#efe9df);--mute:light-dark(#71675c,#b3a99c);--line:light-dark(#ebe3d6,#2f2a22);--soft:light-dark(#f4efe4,#1e1b15);--leaf:light-dark(#3f6b4a,#8fbf98);--leafbg:light-dark(#e9f0e6,#1c261e);--terra:light-dark(#b0562f,#e3906a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}a{color:inherit}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:500;line-height:1.08;letter-spacing:-.015em;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,46px)}h3{font-size:21px}
+p{margin:0 0 1em;max-width:66ch}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.soft{background:var(--soft)}.mute{color:var(--mute)}.lede{font-size:18.5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;font-size:15px;border:0;cursor:pointer;white-space:nowrap}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--terra);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.brand{font-family:Newsreader,Georgia,serif;font-size:21px;text-decoration:none;margin-right:auto;white-space:nowrap}
+.brand i{color:var(--mute)}
+.links{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
+.links a{text-decoration:none;color:var(--mute)}.links a:hover{color:var(--ink)}
+@media(max-width:600px){.bsub{display:none}nav .wrap{gap:8px 10px;padding-bottom:8px}.links{order:3;width:100%;flex-wrap:nowrap;overflow-x:auto;gap:8px;scrollbar-width:none}.links a{flex:none;font-size:14px;padding:7px 12px;border-radius:999px;background:var(--soft);color:var(--ink)}.brand{font-size:17px}nav .btn{padding:0 14px;font-size:14px}}
+</style>
+<nav><div class="wrap">
+<a class="brand" href="#topo"><i>Casa com</i> jardim<span class="bsub"> · Amoreiras</span></a>
+<div class="links"><a href="#casa">A casa</a><a href="#fotos">Fotografias</a><a href="#planta">Planta</a><a href="#bairro">Bairro</a><a href="#info">Informações</a></div>
+<a class="btn" href="#contacto">Marcar visita</a>
+</div></nav>
+
+<style>
+.hero{position:relative;min-height:min(84svh,800px);display:grid;align-items:end;color:#fff;background:#2f4a36;overflow:hidden}
+#lbimg{max-width:100%}
+.hero .art{position:absolute;inset:0;width:100%;height:100%}
+.hero .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,20,12,0) 30%,rgba(15,20,12,.35) 55%,rgba(15,20,12,.7) 100%)}
+.hero .txt{position:relative;z-index:1;padding:0 max(5vw,16px) clamp(28px,5vw,56px);max-width:1240px;width:100%;margin:0 auto}
+.hero h1{font-size:clamp(38px,5.4vw,66px);max-width:15ch;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.hero .sub{margin-top:14px;font-size:clamp(16px,1.6vw,19px);opacity:.95;max-width:48ch}
+.price{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center;margin-top:22px}
+.price b{font-family:Newsreader,Georgia,serif;font-weight:500;font-size:clamp(30px,3.6vw,42px);white-space:nowrap}
+.price .btn{background:#fff;color:#1f1b16}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(10.5em,1fr));border-bottom:1px solid var(--line)}
+.facts div{padding:22px max(2vw,16px);border-right:1px solid var(--line)}
+.facts b{display:block;font-family:Newsreader,Georgia,serif;font-weight:500;font-size:30px;line-height:1.1;white-space:nowrap}
+.facts b.g{color:var(--leaf)}
+.facts span{color:var(--mute);font-size:14px}
+@media(max-width:600px){.hero{min-height:76svh}.facts div{padding:16px}.facts b{font-size:26px}}
+</style>
+<header class="hero" id="topo">
+<img class="ph" src="img/f13.jpg" alt="Zona de refeições junto às janelas para o jardim" style="object-position:50% 55%">
+<div class="txt">
+<h1>Casa com jardim privativo nas Amoreiras</h1>
+<p class="sub">Rés-do-chão renovado com 48 m² de jardim só seu, numa rua calma entre as Amoreiras, o Parque Eduardo VII e o Liceu Francês.</p>
+<div class="price"><b id="preco">595.000 €</b><a class="btn" href="#contacto">Marcar visita</a></div>
+</div>
+</header>
+
+<section class="facts" aria-label="Resumo">
+<div><b>79,6 m²</b><span>área bruta privativa</span></div>
+<div><b class="g">48 m²</b><span>jardim privativo, parte da fração</span></div>
+<div><b>T2</b><span>2 quartos</span></div>
+<div><b>2</b><span>casas de banho</span></div>
+<div><b>Nascente</b><span>luz da manhã no jardim</span></div>
+<div><b>Renovada</b><span>pronta a habitar</span></div>
+</section>
+
+<style>
+.intro{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,72px);align-items:center}
+.slot{display:grid;place-items:center;aspect-ratio:4/3;border-radius:6px;background:var(--leafbg);color:var(--leaf);border:1.5px dashed color-mix(in srgb,var(--leaf) 45%,transparent);font-size:15px;text-align:center;padding:16px}
+.slot b{display:block;font-family:Newsreader,Georgia,serif;font-weight:500;font-size:22px;color:var(--ink)}
+.pts{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:18px 32px;margin-top:26px;padding:0;list-style:none}
+.pts li{border-top:2px solid var(--leaf);padding-top:10px}
+.pts b{display:block;font-weight:600}
+.pts span{color:var(--mute);font-size:15px}
+@media(max-width:900px){.intro{grid-template-columns:1fr}}
+</style>
+<section class="band" id="casa"><div class="wrap">
+<div class="intro">
+<div>
+<h2>Um jardim no centro de Lisboa</h2>
+<p class="lede" style="margin-top:18px">Ter um jardim privativo a poucos minutos a pé das Amoreiras é raro. Aqui, sai-se da sala diretamente para 48 m² de exterior que pertencem à casa.</p>
+<p>O apartamento fica no rés-do-chão de um prédio clássico de Lisboa, anterior a 1951. Foi renovado e está pronto a habitar: dois quartos, duas casas de banho, cozinha equipada e roupeiros embutidos.</p>
+<p>É uma casa compacta e prática, pensada para um casal, uma família pequena ou quem quer viver no centro com um espaço exterior para almoçar ao ar livre, ter plantas ou deixar as crianças brincar.</p>
+</div>
+<img src="img/f08.jpg" alt="Jardim privativo com plantas e sofá de exterior" style="border-radius:6px;aspect-ratio:4/3;object-fit:cover;width:100%">
+</div>
+<ul class="pts">
+<li><b>Jardim registado na fração</b><span>Os 48,45 m² são terreno integrante da fração na caderneta predial, não uma zona comum.</span></li>
+<li><b>Sem obras</b><span>Renovada, com cozinha equipada e roupeiros embutidos.</span></li>
+<li><b>Rua calma</b><span>Uma rua residencial do Bairro Azul, longe do trânsito das avenidas.</span></li>
+<li><b>Escolas à porta</b><span>Muito perto do Liceu Francês Charles Lepierre.</span></li>
+</ul>
+</div></section>
+
+<style>
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0}
+.chip{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:500 15px Inter,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.grid .slot{aspect-ratio:3/2}
+.grid button{padding:0;border:0;background:none;cursor:zoom-in;position:relative;border-radius:4px;overflow:hidden}
+.grid img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.grid figcaption{position:absolute;left:8px;bottom:8px;background:rgba(20,15,10,.62);color:#fff;font-size:13px;padding:3px 10px;border-radius:999px}
+</style>
+<section class="band soft" id="fotos"><div class="wrap">
+<h2>Fotografias</h2>
+<div class="tabs" role="group" aria-label="Filtrar fotografias" id="tabs"></div>
+<div class="grid" id="grid"></div>
+<p class="mute" style="margin-top:16px;font-size:14px">Fotografias do anúncio, usadas a título indicativo.</p>
+</div></section>
+
+<style>
+.plan{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.9fr);gap:clamp(20px,4vw,48px);align-items:start;margin-top:28px}
+.plan .slot{aspect-ratio:4/3;background:var(--bg)}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+td{padding:9px 0;border-bottom:1px solid var(--line)}
+td:last-child{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.small{font-size:13.5px;color:var(--mute);margin-top:12px}
+@media(max-width:900px){.plan{grid-template-columns:1fr}}
+</style>
+<section class="band" id="planta"><div class="wrap">
+<h2>Planta e áreas</h2>
+<div class="plan">
+<button class="slot" id="planbtn" style="background:#fff;cursor:zoom-in;aspect-ratio:auto;padding:12px"><img src="img/f30.jpg" alt="Planta da casa" style="max-height:520px;margin:auto"></button>
+<div>
+<table><tbody>
+<tr><td>Área bruta privativa</td><td>79,6 m²</td></tr>
+<tr><td>Jardim privativo</td><td>48,45 m²</td></tr>
+<tr><td>Quartos</td><td>2</td></tr>
+<tr><td>Casas de banho</td><td>2</td></tr>
+<tr><td>Andar</td><td>Rés-do-chão</td></tr>
+<tr><td>Orientação</td><td>Nascente</td></tr>
+<tr><td>Prédio</td><td>Anterior a 1951</td></tr>
+</tbody></table>
+<p class="small">Áreas da caderneta predial. As áreas úteis de cada divisão entram aqui quando houver planta medida.</p>
+</div>
+</div>
+</div></section>
+
+<style>
+.hood{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
+.map{position:relative;border-radius:6px;overflow:hidden;background:var(--leafbg);border:1px solid var(--line)}
+.map svg{display:block;width:100%;height:auto}
+.map text{font:600 13px Inter,sans-serif;fill:var(--ink)}
+.map .t2{font-weight:400;fill:var(--mute);font-size:12px}
+.pois{display:grid;grid-template-columns:1fr 1fr;gap:6px 28px;margin:18px 0 0;padding:0;list-style:none}
+.pois li{padding:10px 0;border-bottom:1px solid var(--line)}
+.pois b{display:block;font-weight:600}
+.pois span{font-size:14px;color:var(--mute)}
+.pois li.key b{color:var(--leaf)}
+@media(max-width:900px){.hood{grid-template-columns:1fr}}
+@media(max-width:600px){.pois{grid-template-columns:1fr}}
+</style>
+<section class="band soft" id="bairro"><div class="wrap hood">
+<div>
+<h2>Entre as Amoreiras e o Parque</h2>
+<p style="margin-top:14px">O Bairro Azul é um dos bairros mais bonitos e tranquilos das Avenidas Novas, classificado pela Câmara de Lisboa pelo seu valor urbano. Tem cafés, mercearias e escolas à porta, e as compras, o parque e o metro fazem-se a pé.</p>
+<ul class="pois" id="pois"></ul>
+<p class="small"><a href="https://www.google.com/maps/search/?api=1&query=Rua+da+Artilharia+Um+100,+1070-014+Lisboa">Ver a localização no Google Maps</a></p>
+</div>
+<div class="map" role="img" aria-label="Mapa esquemático com a casa entre as Amoreiras, o Parque Eduardo VII e o El Corte Inglés">
+<svg viewBox="0 0 520 440">
+<rect width="520" height="440" fill="var(--leafbg)"/>
+<g stroke="var(--line)" stroke-width="14" stroke-linecap="round" fill="none"><path d="M20 250 L500 190"/><path d="M150 40 L230 420"/><path d="M330 30 L380 420"/><path d="M40 380 L480 330"/></g>
+<rect x="340" y="240" width="150" height="130" rx="10" fill="var(--leaf)" opacity=".28"/>
+<g id="pins"></g>
+</svg>
+</div>
+</div></section>
+
+<style>
+.cond{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:14px;margin-top:28px}
+.card{background:var(--soft);border:1px solid var(--line);border-radius:6px;padding:20px 22px}
+.card h3{font-size:19px;margin-bottom:6px}
+.card p{font-size:15.5px;margin:0;color:var(--mute)}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font-weight:600}
+details p{margin:10px 0 0;color:var(--mute)}
+</style>
+<section class="band" id="info"><div class="wrap">
+<h2>Informações adicionais</h2>
+<div class="cond">
+<div class="card"><h3>Preço</h3><p><span id="preco2">595.000 €</span>. Rés-do-chão com jardim privativo de 48 m².</p></div>
+<div class="card"><h3>Prédio</h3><p>Prédio clássico de seis pisos, anterior a 1951, em propriedade horizontal.</p></div>
+<div class="card"><h3>Estacionamento</h3><p>Sem garagem. Estacionamento de residentes na rua e parques públicos perto, nas Amoreiras.</p></div>
+<div class="card"><h3>Certificado energético</h3><p>Em emissão.</p></div>
+</div>
+<div style="margin-top:32px;max-width:820px">
+<details><summary>O jardim é mesmo privativo?</summary><p>Sim. Na caderneta predial, os 48,45 m² de terreno estão registados como parte integrante da fração, e não como zona comum do prédio.</p></details>
+<details><summary>Que documentos estão disponíveis?</summary><p>Caderneta predial, certidão do registo predial, certificado energético e planta. A documentação completa é partilhada com quem avançar depois da visita.</p></details>
+<details><summary>O prédio precisa de licença de utilização?</summary><p>Não. Os prédios construídos antes de 7 de agosto de 1951 estão dispensados de licença de utilização, e a caderneta indica essa data de construção.</p></details>
+<details><summary>O que fica com a casa?</summary><p>A cozinha equipada com eletrodomésticos e os roupeiros embutidos.</p></details>
+</div>
+</div></section>
+
+<style>
+.contact{background:var(--leafbg)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:32px;align-items:center}
+.act{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.btn.wa{background:#1f7a4d;color:#fff;min-width:200px}
+.cinfo{font-size:16px;margin:6px 0 0;line-height:1.7}
+footer{padding:28px max(5vw,16px);font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:900px){.contact .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band contact" id="contacto"><div class="wrap">
+<div>
+<h2>Venha conhecer a casa</h2>
+<p style="margin-top:14px">Envie mensagem a dizer quando lhe dá jeito e combinamos a visita.</p>
+</div>
+<div class="act">
+<a class="btn wa" id="wa" href="#contacto">WhatsApp</a>
+<div class="row"><a class="btn ghost" id="tel" href="#contacto">Ligar</a><a class="btn ghost" id="mail" href="#contacto">Email</a></div>
+<p class="cinfo" id="cinfo"></p>
+</div>
+</div></section>
+
+<footer><div class="wrap"><span>Rua da Artilharia Um, Bairro Azul, Lisboa</span><span><a href="https://www.idealista.pt/imovel/35476756/">Anúncio no idealista</a></span></div></footer>
+
+<dialog id="lb" aria-label="Fotografia ampliada" style="border:0;padding:0;background:#0d0b09;color:#fff;width:100vw;height:100vh;max-width:100vw;max-height:100vh;margin:0">
+<div style="display:grid;grid-template-rows:auto 1fr;height:100%">
+<div style="display:flex;justify-content:space-between;align-items:center;padding:10px 16px"><span id="lbcap"></span><button id="lbx" class="btn ghost" style="color:#fff;border-color:#fff8">Fechar</button></div>
+<div style="display:grid;place-items:center;min-height:0;padding:0 8px"><img id="lbimg" alt="" style="max-height:100%;object-fit:contain"></div>
+</div></dialog>
+
+<script>
+{
+/* ---- Dados a preencher ---- */
+const CONTACTO={nome:"",telefone:"",email:""}; // ex.: telefone "351912345678", sem espaços nem +
+/* Fotografias: [ficheiro em img/ (vazio = espaço reservado), categoria, legenda] */
+const P=[
+["f08.jpg","Jardim","Jardim privativo"],["f12.jpg","Jardim","Janelas para o jardim"],["f28.jpg","Jardim","Plantas junto ao jardim"],
+["f13.jpg","Sala","Zona de refeições virada para o jardim"],["f14.jpg","Sala","Zona de refeições"],["f15.jpg","Sala","Zona de refeições"],["f16.jpg","Sala","Zona de refeições"],
+["f01.jpg","Sala","Sala e cozinha em open space"],["f04.jpg","Sala","Sala de estar"],["f07.jpg","Sala","Sala de estar"],["f09.jpg","Sala","Sala de estar"],["f10.jpg","Sala","Sala de estar"],["f11.jpg","Sala","Vista do open space"],
+["f02.jpg","Cozinha","Cozinha com ilha"],["f03.jpg","Cozinha","Cozinha aberta para a sala"],["f05.jpg","Cozinha","Cozinha"],["f06.jpg","Cozinha","Cozinha e arrumação"],["f17.jpg","Cozinha","Cozinha"],
+["f20.jpg","Quartos","Quarto principal"],["f21.jpg","Quartos","Quarto principal"],["f22.jpg","Quartos","Quarto principal com roupeiro"],
+["f23.jpg","Quartos","Quarto das crianças"],["f24.jpg","Quartos","Quarto das crianças"],["f25.jpg","Quartos","Quarto das crianças"],
+["f26.jpg","Casas de banho","Casa de banho"],["f27.jpg","Casas de banho","Casa de banho com duche"],
+["f18.jpg","Entrada e rua","Corredor"],["f19.jpg","Entrada e rua","Entrada"],["f29.jpg","Entrada e rua","Rua da Artilharia Um"]
+];
+const POIS=[
+["Amoreiras Shopping","Compras, cinema, supermercado e restaurantes",true,95,320],
+["Parque Eduardo VII","O grande parque do centro de Lisboa",true,405,300],
+["El Corte Inglés","Compras, supermercado gourmet e cinema",true,360,80],
+["Liceu Francês Charles Lepierre","Escola francesa, muito perto de casa",false,270,165],
+["Metro São Sebastião e Marquês de Pombal","Linhas azul, vermelha e amarela",false,0,0],
+["Acessos","Duarte Pacheco, A5 para Cascais, aeroporto a cerca de 15 min",false,0,0]
+];
+/* --------------------------- */
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const cats=["Todas","Jardim","Sala","Cozinha","Quartos","Casas de banho","Entrada e rua"];
+const tabs=document.getElementById("tabs"),grid=document.getElementById("grid");
+let cur="Todas",list=P;
+tabs.innerHTML=cats.map(c=>`<button class="chip" aria-pressed="${c===cur}" data-c="${esc(c)}">${esc(c)}</button>`).join("");
+function render(){
+  list=cur==="Todas"?P:P.filter(p=>p[1]===cur);
+  grid.innerHTML=list.map((p,i)=>p[0]
+    ?`<button data-i="${i}" aria-label="Ampliar: ${esc(p[2])}"><img src="img/${esc(p[0])}" alt="${esc(p[2])}"><figcaption>${esc(p[2])}</figcaption></button>`
+    :`<div class="slot"><div><b>${esc(p[1])}</b>${esc(p[2])}</div></div>`).join("");
+  for(const b of tabs.children)b.setAttribute("aria-pressed",b.dataset.c===cur);
+}
+tabs.addEventListener("click",e=>{const b=e.target.closest("button");if(b){cur=b.dataset.c;render()}});
+render();
+const lb=document.getElementById("lb");
+grid.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const p=list[+b.dataset.i];document.getElementById("lbimg").src="img/"+p[0];document.getElementById("lbcap").textContent=p[2];try{lb.showModal()}catch(x){lb.setAttribute("open","")}});
+document.getElementById("lbx").onclick=()=>lb.close();
+document.getElementById("planbtn").onclick=()=>{document.getElementById("lbimg").src="img/f30.jpg";document.getElementById("lbcap").textContent="Planta";try{lb.showModal()}catch(x){lb.setAttribute("open","")}};
+
+document.getElementById("pois").innerHTML=POIS.map(p=>`<li class="${p[2]?"key":""}"><b>${esc(p[0])}</b><span>${esc(p[1])}</span></li>`).join("");
+const NS="http://www.w3.org/2000/svg",pins=document.getElementById("pins");
+const pin=(x,y,label,home)=>{const g=document.createElementNS(NS,"g");g.innerHTML=home
+  ?`<circle cx="${x}" cy="${y}" r="16" fill="var(--terra)"/><circle cx="${x}" cy="${y}" r="6" fill="#fff"/><text x="${x+22}" y="${y+5}">A casa</text>`
+  :`<circle cx="${x}" cy="${y}" r="9" fill="var(--leaf)"/><text x="${x}" y="${y-16}" text-anchor="middle">${esc(label)}</text>`;pins.appendChild(g)};
+POIS.filter(p=>p[3]).forEach(p=>pin(p[3],p[4],p[0].replace(" Charles Lepierre","").replace(" Shopping",""),false));
+pin(220,245,"",true);
+const cap=document.createElementNS(NS,"text");cap.setAttribute("x","16");cap.setAttribute("y","428");cap.setAttribute("class","t2");cap.textContent="Esquema ilustrativo, sem escala";pins.appendChild(cap);
+
+const wa=document.getElementById("wa"),tel=document.getElementById("tel"),mail=document.getElementById("mail"),ci=document.getElementById("cinfo");
+if(CONTACTO.telefone){
+  const msg=encodeURIComponent("Olá, vi o site da casa com jardim nas Amoreiras e gostava de marcar uma visita.");
+  wa.href=`https://wa.me/${CONTACTO.telefone}?text=${msg}`;tel.href=`tel:+${CONTACTO.telefone}`;
+}
+if(CONTACTO.email)mail.href=`mailto:${CONTACTO.email}?subject=${encodeURIComponent("Casa com jardim nas Amoreiras")}`;
+ci.textContent=[CONTACTO.nome,CONTACTO.telefone&&("+"+CONTACTO.telefone),CONTACTO.email].filter(Boolean).join(" · ")||"Contactos do proprietário a acrescentar.";
+}
+</script>
+</body>
+</html>
